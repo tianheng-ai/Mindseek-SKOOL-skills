@@ -1,0 +1,14 @@
+interface:
+  display_name: AI 機會雷達
+  short_description: 用簡短對話找到 AI 提效與變現想法，帶走 Markdown 行動單和可視化成果頁。
+  default_prompt: 使用 $expert-ai-pathways，以最多三輪簡短互動找出我的 AI 機會，選定第一個作品，同時產出 Markdown
+    行動單和可視化成果頁。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
