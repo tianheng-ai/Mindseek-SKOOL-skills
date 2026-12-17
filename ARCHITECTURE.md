@@ -4,8 +4,8 @@ thresholds:
   function_lines: 80    # 單一函式（健檢與推送前檢查用）
   fan_in: 25            # 被幾個檔依賴（只有健檢用）
 checkup:
-  last_date: 2026-11-21
-  last_commit: c3f1f70c896165f7e484a2352dd7271fb05bb717
+  last_date: 2026-12-17
+  last_commit: 515a9325802cf1c9202e92cb1d29a75b7410ea67
   every_prs: 10         # 近 30 天合併量很少，取下限 10
   every_days: 14
 ---
